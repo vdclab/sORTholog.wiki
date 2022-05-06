@@ -31,7 +31,7 @@ module load conda
 
 :warning: **This step will be necessary each time you want to use sORTholog on HiPergator.**
 
-After that the step are the same as in [How to install and setup sORTholog](#2.-How-to-Install-and-Set-Up-sORTholog.md).
+After that the step are the same as in [How to install and setup sORTholog](https://github.com/vdclab/sORTholog/wiki/2.-How-to-Install-and-Set-Up-sORTholog).
 
 ## Step C3: configure sbatch jobs (Need to be changed if you are not from VDCLab)
 
