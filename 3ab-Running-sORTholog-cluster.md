@@ -31,9 +31,7 @@ module load conda
 
 :warning: **This step will be necessary each time you want to use sORTholog on HiPergator.**
 
-After that the step are the same as in [Step 1: install Snakemake and Snakedeploy](#step-1-install-snakemake-and-snakedeploy), [Step 2: deploy workflow](#step-2-deploy-workflow), and [Step 3: configure workflow](#step-3-configure-workflow).
-
-[▲ Back to table of content ▲](#table-of-content)
+After that the step are the same as in [How to install and setup sORTholog](#2.-How-to-Install-and-Set-Up-sORTholog.md).
 
 ## Step C3: configure sbatch jobs (Need to be changed if you are not from VDCLab)
 
@@ -54,8 +52,6 @@ Here are the options:
 
 Only the account and qos parameters need to be changed, the other values can be left as defaults.
 
-[▲ Back to table of content ▲](#table-of-content)
-
 ## Step C4: run the workflow
 
 Given that the workflow has been properly deployed and configured, it can be executed as follows.
@@ -74,9 +70,12 @@ As previously, if you want to run the workflow with the additional step to speed
 snakemake -j 5 --use-conda --profile config/slurm -C speedup=True 
 ```
 
-As previously you can also generate a report following [Step 5: Generate report](#step-5-generate-report).
+As in the general used you can also generate a report
 
-[▲ Back to table of content ▲](#table-of-content)
+```shell
+snakemake --report report.zip --report-stylesheet config/report.css
+```
+The resulting report.zip file can be passed on to collaborators, provided as a supplementary file in publications.
 
 # Additional information
 
