@@ -32,7 +32,7 @@ to install both Snakemake and Snakedeploy in an isolated environment.
 
 Given that Snakemake and Snakedeploy are installed and available (see [Step 1: install Snakemake and Snakedeploy](#snakemake-and-snakedeploy-installation)), the workflow can be deployed as follows.
 
-Activate the snakemkae environment
+Activate the snakemake environment
 
 ```shell
 conda activate snakemake
